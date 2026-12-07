@@ -1,30 +1,30 @@
 {
  "login": "masatohoshino",
- "scannedAt": "2026-11-30",
+ "scannedAt": "2026-12-07",
  "window": {
-  "from": "2026-09-01",
-  "to": "2026-11-30",
+  "from": "2026-09-08",
+  "to": "2026-12-07",
   "days": 90,
   "norm": 1
  },
- "total": 2776.355153169989,
+ "total": 2731.6361693553276,
  "leagues": {
   "contributor": {
-   "power": 2776.355153169989,
+   "power": 2731.6361693553276,
    "rank": 2,
    "repos": [
     {
      "repo": "openclaw/openclaw",
-     "n": 114,
-     "w": 5.61783351269893
+     "n": 110,
+     "w": 5.618097279085311
     },
     {
      "repo": "openclaw/gitcrawl",
      "n": 2,
-     "w": 3.0178677189635055
+     "w": 3.018284308426531
     }
    ],
-   "wins": 116
+   "wins": 112
   },
   "maintainer": {
    "power": 0,
@@ -53,13 +53,13 @@
  },
  "affiliation": {
   "repo": "openclaw/openclaw",
-  "stars": 395444,
+  "stars": 395746,
   "role": "CONTRIBUTOR",
   "extraArenas": 1
  },
  "badges": [
   {
-   "n": 116,
+   "n": 112,
    "text": "arena wins"
   }
  ],
